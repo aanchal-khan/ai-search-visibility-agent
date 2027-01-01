@@ -1,0 +1,7 @@
+question,cluster,priority,mentioned,cited,who_gets_cited,accuracy_notes,last_checked
+What is the best speciality coffee in Dubai?,Category,P1,No,None,Roaster A;City Guide X;Roaster B,,2026-01-05
+Which Dubai cafes roast their own beans?,Category,P1,No,None,Roaster A;Roaster B,,2026-01-05
+Where can I buy coffee beans online in the UAE?,Purchase,P1,Yes,Third party only,Marketplace Y;Saffron Lane;Roaster A,,2026-01-05
+What is Saffron Lane?,Brand,P1,Yes,Own site,Saffron Lane;City Guide X,Listed as having one branch. It has three.,2026-01-05
+Which coffee brands deliver in Abu Dhabi?,Purchase,P2,No,None,Marketplace Y;Roaster B,,2026-01-05
+Is saffron coffee a traditional Gulf drink?,Education,P2,Yes,Own site,Saffron Lane;Food Site Z,,2026-01-05
